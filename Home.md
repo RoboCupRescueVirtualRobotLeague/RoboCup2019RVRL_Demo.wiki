@@ -3,7 +3,7 @@ Welcome to the RC2019RVRL wiki!
 ![The group photo.](wiki/img/_RVRL_GroupPhoto.jpg)  
 
 ## The Scoring Table
-![The Scoring Table](https://docs.google.com/spreadsheets/d/1pqKf734-dE6duf7Uh7dZn67BCxT79KIEsecrimFaneA/edit#gid=1427507599)  
+[The Scoring Table](https://docs.google.com/spreadsheets/d/1pqKf734-dE6duf7Uh7dZn67BCxT79KIEsecrimFaneA/edit#gid=1427507599)  
 
 ## Field images and victim locations
 GREEN rectangles mean alive victim location.  
