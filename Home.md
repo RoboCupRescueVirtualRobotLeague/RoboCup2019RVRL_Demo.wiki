@@ -5,17 +5,14 @@ Welcome to the RC2019RVRL wiki!
 ## The Scoring Table
 [The Scoring Table](https://docs.google.com/spreadsheets/d/1pqKf734-dE6duf7Uh7dZn67BCxT79KIEsecrimFaneA/edit#gid=1427507599)  
 
-## Field images and victim locations
-GREEN rectangles mean alive victim location.  
-RED rectangles mean dead victim location.  
-BLUE rectangles mean robot start location.  
-If a field image has just one blue rectanble, 4 robots started from almost same location.  
+## Field images and search points
+RED marks mean search points.  
 
 __* Preliminary 1__  
 ![Preliminary 1 field image and victim location.](wiki/img/P1_victims_location.png)  
 
 __* Preliminary 2__  
-![Preliminary 2 field image and victim location.](wiki/img/P2_victims_location.jpg)  
+![Preliminary 2 field image and victim location.](wiki/img/P2_victims_location.png)  
 
 __* Preliminary 3__  
 ![Preliminary 3 field image and victim location.](wiki/img/P3_victims_location.png)  
@@ -24,10 +21,10 @@ __* Preliminary 4__
 ![Preliminary 4 field image and victim location.](wiki/img/P4_victims_location.png)  
 
 __* Preliminary 5__  
-![Preliminary 5 field image and victim location.](wiki/img/P5_victims_location.png)  
+![Preliminary 5 field image and victim location.](wiki/img/SF1_victims_location.png)  
 
 __* Preliminary 6__  
-![Preliminary 6 field image and victim location.](wiki/img/P6_victims_location.png)  
+![Preliminary 6 field image and victim location.](wiki/img/SF1_victims_location.png)  
 
 __* Final__  
 ![Final field image and victim location.](wiki/img/F_victims_location.png)  
@@ -66,21 +63,21 @@ __* Preliminary 4__
 - Eslam  
 ![Preliminary4_Eslam_map.](wiki/img/P4_Eslam_map.png)  
 
-__* Preliminary 5__
+__* Semi-Final 1__
 - ATR_KENT
-![Preliminary5_ATR_KENT_map.](wiki/img/P5_ATR_KENT_map.png)  
+![Preliminary5_ATR_KENT_map.](wiki/img/SF1_ATR_KENT_map.png)  
 - MRL
-![Preliminary5_MRL_map.](wiki/img/P5_MRL_map.png)  
+![Preliminary5_MRL_map.](wiki/img/SF1_MRL_map.png)  
 - Eslam  
-![Preliminary5_Eslam_map.](wiki/img/P5_Eslam_map.png)  
+![Preliminary5_Eslam_map.](wiki/img/SF1_Eslam_map.png)  
 
-__* Preliminary 6__
+__* Semi-Final 2__
 - ATR_KENT
-![Preliminary6_ATR_KENT_map.](wiki/img/P6_ATR_KENT_map.png)  
+![Preliminary6_ATR_KENT_map.](wiki/img/SF2_ATR_KENT_map.png)  
 - MRL
-![Preliminary6_MRL_map.](wiki/img/P6_MRL_map.png)  
+![Preliminary6_MRL_map.](wiki/img/SF2_MRL_map.png)  
 - Eslam  
-![Preliminary6_Eslam_map.](wiki/img/P6_Eslam_map.png)  
+![Preliminary6_Eslam_map.](wiki/img/SF2_Eslam_map.png)  
 
 __* Final__
 - ATR_KENT
