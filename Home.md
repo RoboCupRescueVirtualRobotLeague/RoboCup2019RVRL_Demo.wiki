@@ -34,7 +34,7 @@ __* Final__
 __* Preliminary 1__
 - ATR_KENT
 ![Preliminary1_ATR_KENT_map.](wiki/img/P1_ATR_KENT_map.png)  
-[Preliminary1_ATR_KENT_video.](wiki/img/P1_ATR_KENT.mp4) 
+[Preliminary1_ATR_KENT_video.](wiki/img/P1_ATR_KENT.mp4)
 - MRL
 ![Preliminary1_MRL_map.](wiki/img/P1_MRL_map.png)  
 - Eslam  
@@ -100,4 +100,4 @@ __* Exhibition__
 - Eslam  
 ![Exhibition_Eslam_map.](wiki/img/E_Eslam_map.png)  
 
-### Updated : 5th July 2019  
+### Updated : 7th July 2019  
