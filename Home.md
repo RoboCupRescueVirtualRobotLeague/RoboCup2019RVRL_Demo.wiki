@@ -88,16 +88,20 @@ __* Semi-Final 2__
 __* Final__  
 - ATR_KENT  
 ![Final_ATR_KENT_map.](wiki/img/F_ATR_KENT_map.png)  
+[Final_MRL_video.](wiki/img/F_MRL.mp4)  
 - MRL  
 ![Final_MRL_map.](wiki/img/F_MRL_map.png)  
+[Final_MRL_video.](wiki/img/F_MRL.mp4)  
 - Eslam  
 ![Final_Eslam_map.](wiki/img/F_Eslam_map.png)  
+[Final_MRL_video.](wiki/img/F_MRL.mp4)  
 
 __* Exhibition__  
 - ATR_KENT  
 ![Exhibition_ATR_KENT_map.](wiki/img/E_ATR_KENT_map.png)  
 - MRL  
 ![Exhibition_MRL_map.](wiki/img/E_MRL_map.png)  
+[Exhibition_MRL_video.](wiki/img/E_MRL.mp4)  
 - Eslam  
 ![Exhibition_Eslam_map.](wiki/img/E_Eslam_map.png)  
 
