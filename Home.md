@@ -20,14 +20,14 @@ __* Preliminary 3__
 __* Preliminary 4__  
 ![Preliminary 4 field image and victim location.](wiki/img/P4_victims_location.png)  
 
-__* Preliminary 5__  
-![Preliminary 5 field image and victim location.](wiki/img/SF1_victims_location.png)  
+__* Semi-Final 1__  
+![Preliminary 5 field image and victim location.](wiki/img/SF1_victims_location-65.png)  
 
-__* Preliminary 6__  
-![Preliminary 6 field image and victim location.](wiki/img/SF1_victims_location.png)  
+__* Semi-Final 2__  
+![Preliminary 6 field image and victim location.](wiki/img/SF2_victims_location-509.png)  
 
 __* Final__  
-![Final field image and victim location.](wiki/img/F_victims_location.png)  
+![Final field image and victim location.](wiki/img/F_victims_location-265.png)  
 
 ## Submitted maps from teams.  
 
@@ -51,50 +51,50 @@ __* Preliminary 2__
 
 __* Preliminary 3__  
 - ATR_KENT  
-![Preliminary3_ATR_KENT_map.](wiki/img/P3_ATR_KENT_map.png)  
+![Preliminary3_ATR_KENT_map.](wiki/img/P3_ATR_KENT_map-14.png)  
 [Preliminary3_ATR_KENT_video.](wiki/img/P3_ATR_KENT.mp4)  
 - MRL  
-![Preliminary3_MRL_map.](wiki/img/P3_MRL_map.png)  
+![Preliminary3_MRL_map.](wiki/img/P3_MRL_map-63.png)  
 [Preliminary3_MRL_video.](wiki/img/P3_MRL.mp4)  
 - Eslam  
-![Preliminary3_Eslam_map.](wiki/img/P3_Eslam_map.png)  
+![Preliminary3_Eslam_map.](wiki/img/P3_Eslam_map-63.png)  
 
 __* Preliminary 4__  
 - ATR_KENT  
 ![Preliminary4_ATR_KENT_map.](wiki/img/P4_ATR_KENT_map.png)  
 [Preliminary4_ATR_KENT_video.](wiki/img/P4_ATR_KENT.mp4)  
 - MRL  
-![Preliminary4_MRL_map.](wiki/img/P4_MRL_map.png)  
+![Preliminary4_MRL_map.](wiki/img/P4_MRL_map-30.png)  
 [Preliminary4_MRL_video.](wiki/img/P4_MRL.mp4)  
 - Eslam  
-![Preliminary4_Eslam_map.](wiki/img/P4_Eslam_map.png)  
+![Preliminary4_Eslam_map.](wiki/img/P4_Eslam_map-13.png)  
 
 __* Semi-Final 1__  
 - ATR_KENT  
-![Semi-Final1_ATR_KENT_map.](wiki/img/SF1_ATR_KENT_map.png)  
+![Semi-Final1_ATR_KENT_map.](wiki/img/SF1_ATR_KENT_map-30.png)  
 - MRL  
-![Semi-Final1_MRL_map.](wiki/img/SF1_MRL_map.png)  
+![Semi-Final1_MRL_map.](wiki/img/SF1_MRL_map-46.png)  
 - Eslam  
-![Semi-Final1_Eslam_map.](wiki/img/SF1_Eslam_map.png)  
+![Semi-Final1_Eslam_map.](wiki/img/SF1_Eslam_map-61.png)  
 
 __* Semi-Final 2__  
 - ATR_KENT  
-![Semi-Final2_ATR_KENT_map.](wiki/img/SF2_ATR_KENT_map.png)  
+![Semi-Final2_ATR_KENT_map.](wiki/img/SF2_ATR_KENT_map-139.png)  
 - MRL  
-![Semi-Final2_MRL_map.](wiki/img/SF2_MRL_map.png)  
+![Semi-Final2_MRL_map.](wiki/img/SF2_MRL_map-109.png)  
 - Eslam  
-![Semi-Final2_Eslam_map.](wiki/img/SF2_Eslam_map.png)  
+![Semi-Final2_Eslam_map.](wiki/img/SF2_Eslam_map-109.png)  
 
 __* Final__  
 - ATR_KENT  
-![Final_ATR_KENT_map.](wiki/img/F_ATR_KENT_map.png)  
-[Final_MRL_video.](wiki/img/F_MRL.mp4)  
+![Final_ATR_KENT_map.](wiki/img/F_ATR_KENT_map-54.png)  
+[Final_ATR_KENT_video.](wiki/img/F_ATR_KENT.mp4)  
 - MRL  
-![Final_MRL_map.](wiki/img/F_MRL_map.png)  
+![Final_MRL_map.](wiki/img/F_MRL_map-84.png)  
 [Final_MRL_video.](wiki/img/F_MRL.mp4)  
 - Eslam  
-![Final_Eslam_map.](wiki/img/F_Eslam_map.png)  
-[Final_MRL_video.](wiki/img/F_MRL.mp4)  
+![Final_Eslam_map.](wiki/img/F_Eslam_map-84.png)  
+[Final_Eslam_video.](wiki/img/F_Eslam.mp4)  
 
 __* Exhibition__  
 - ATR_KENT  
